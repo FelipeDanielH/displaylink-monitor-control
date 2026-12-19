@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Monitores
+Comment=Brillo y contraste físicos de los monitores
+Exec=displaylink-monitor-control
+Icon=video-display
+Terminal=false
+Categories=Utility;GTK;
+Keywords=Brillo;Contraste;Master-G;StarTech;DisplayLink;DDC;
+StartupNotify=true

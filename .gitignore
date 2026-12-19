@@ -1,0 +1,4 @@
+.preferencias-*
+__pycache__/
+dist/
+INVESTIGACION.md

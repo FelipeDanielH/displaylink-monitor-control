@@ -1,0 +1,3 @@
+# Acceso de la sesión local activa solo a los adaptadores de este modelo de dock.
+SUBSYSTEM=="i2c-dev", KERNEL=="i2c-[0-9]*", ATTR{name}=="DisplayLink I2C Adapter", SUBSYSTEMS=="platform", DRIVERS=="evdi", ENV{.EVDI_DOCK}="$attr{device/idVendor}:$attr{device/idProduct}"
+SUBSYSTEM=="i2c-dev", ENV{.EVDI_DOCK}=="17e9:4307", TAG+="uaccess"
